@@ -12,7 +12,7 @@
   <img alt="Open to" src="https://img.shields.io/badge/Open%20to-ML%20%2F%20AI%20roles%20%C2%B7%20funded%20research-C8952E?style=flat-square"/>
 </p>
 
-I build machine-learning models and then try hard to break them. My research is about what happens after the benchmark: models that score 99% and then miss more than a third of real fires under distribution shift, INT8 compression that is lossless in-domain and lossy in the field, and evaluation protocols that can tell the difference. Lately I have been working on generative models: diffusion and flow matching from scratch, LoRA and DreamBooth on Stable Diffusion, and what fast inference really costs.
+I build machine-learning models and then try hard to break them. My research is about what happens after the benchmark: models that score 99% and then miss more than a third of real fires under distribution shift, INT8 compression that is lossless in-domain and lossy in the field, and evaluation protocols that can tell the difference. Lately I have been working on generative models: diffusion and flow matching from scratch, LoRA and DreamBooth on Stable Diffusion, and what fast inference really costs. I am also measuring how small LLMs handle Urdu, starting with cultural bias.
 
 Researcher at the Department of Computer Science & IT, University of Kotli (AJ&K). The portfolio projects below ship as executed notebooks you can rerun on a free Colab runtime, the paper repositories hold the code behind J1 and J2, and the live demos open in any browser.
 
@@ -20,6 +20,7 @@ Researcher at the Department of Computer Science & IT, University of Kotli (AJ&K
 
 | Project | What | Key result | Stack |
 |---|---|---|---|
+| [**urdu-cultural-bias-small-llms**](https://github.com/Ashhar-Hussain/urdu-cultural-bias-small-llms) | Camellia's Urdu cultural-bias test re-run on six small open Qwen models, scoring the same entities in Urdu and in English | A Pakistani setting lowers the preference for Western entities by 23–31 points in English but by at most 2.7 in Urdu: the models react to the cultural cue almost only in English | transformers · Qwen2.5 / Qwen3 / Qwen3.5 · CPU bf16 |
 | [**genai-diffusion-lab**](https://github.com/Ashhar-Hussain/genai-diffusion-lab) | Flow matching vs DDPM from scratch, LoRA vs full fine-tuning, DreamBooth-LoRA on SD 1.5, and what fast inference costs | DreamBooth-LoRA: rank 4 at 250 steps balances subject vs prompt fidelity in a 1.5 MB adapter; on a T4, DPM-Solver++ 15 is 9.2× faster than fp32 with no CLIP-T loss, LCM-LoRA 32.6× at a measurable cost | PyTorch · diffusers · peft · Colab T4 |
 | [**rag-retrieval-ablation**](https://github.com/Ashhar-Hussain/rag-retrieval-ablation) | Retrieval scored separately from generation: BM25, dense, hybrid, re-ranking, local LLM | Re-ranking lifts Recall@1 from 0.77 to 0.89 on 1,000 questions, yet a 0.5 B local LLM gains only +0.03 F1 (not significant); misses become wrong answers, never refusals | sentence-transformers · Qwen2.5 · SQuAD |
 | [**Evaluation-Code**](https://github.com/Ashhar-Hussain/Evaluation-Code) | Code for paper J1: explainable wildfire detection under distribution shift | 6 models at 97.9–99.0% in-domain all lose ~24 points on an independent dataset | TensorFlow · Grad-CAM · SHAP |
