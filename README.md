@@ -16,6 +16,15 @@ I build machine-learning models and then try hard to break them. My research is 
 
 Researcher at the Department of Computer Science & IT, University of Kotli (AJ&K). The portfolio projects below ship as executed notebooks you can rerun on a free Colab runtime, the paper repositories hold the code behind J1 and J2, and the live demos open in any browser.
 
+### Project gallery
+
+<table>
+<tr><td width="50%"><a href="https://github.com/Ashhar-Hussain/urdu-cultural-bias-small-llms"><img src="assets/projects/urdu-cultural-bias.jpg" alt="Cultural bias of small open LLMs in Urdu"></a></td><td width="50%"><a href="https://github.com/Ashhar-Hussain/Evaluation-Code"><img src="assets/projects/wildfire-under-shift.jpg" alt="Explainable and TinyML wildfire detection under distribution shift"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Ashhar-Hussain/genai-diffusion-lab"><img src="assets/projects/dreambooth-lora-fast-inference.jpg" alt="DreamBooth-LoRA on Stable Diffusion 1.5 and fast inference"></a></td><td width="50%"><a href="https://github.com/Ashhar-Hussain/genai-diffusion-lab"><img src="assets/projects/flow-matching-vs-ddpm.jpg" alt="Flow matching vs DDPM, built from scratch"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Ashhar-Hussain/rag-retrieval-ablation"><img src="assets/projects/rag-retrieval-ablation.jpg" alt="RAG retrieval ablation with a local LLM"></a></td><td width="50%"><a href="https://github.com/Ashhar-Hussain/gharchive-spark-lakehouse"><img src="assets/projects/gharchive-spark-lakehouse.jpg" alt="GH Archive Spark lakehouse with a data contract"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Ashhar-Hussain/retail-analytics-sql"><img src="assets/projects/online-retail-bi.jpg" alt="Online Retail II: SQL analytics, Power BI and Tableau"></a></td><td width="50%"><a href="https://github.com/Ashhar-Hussain/bank-marketing-decision-ml"><img src="assets/projects/bank-marketing-decisions.jpg" alt="Bank marketing: leakage-free validation and profit-based calls"></a></td></tr>
+</table>
+
 ### Featured work
 
 | Project | What | Key result | Stack |
