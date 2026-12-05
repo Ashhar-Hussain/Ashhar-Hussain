@@ -60,7 +60,7 @@ Built for fictional businesses to show what a client gets. Each one opens in any
 | [**Online Retail Sales Dashboard**](https://online-retail-sales-dashboard.netlify.app) | Revenue, orders and customers over time, cohort retention, RFM segments, top markets and product pairs from 1,003,340 cleaned order lines | DuckDB SQL · Python · SVG charts in JavaScript |
 | [**Online Retail Sales on Tableau Public**](https://public.tableau.com/app/profile/ashhar.hussain/viz/OnlineRetailSalesDashboard_17956445189300/Overview) | Overview, customer and market dashboards; the matching three-page Power BI report has 23 documented DAX measures | Tableau (LOD expressions) · Power BI · DAX · Power Query |
 | [**Lemon Pail Cleaning**](https://lemon-pail-cleaning.netlify.app) | Landing page with an instant price calculator, a booking form with input checks, light and dark themes and SEO markup, in one 48 KB file | HTML · CSS · JavaScript · SVG |
-| [**Hue Tubes**](https://hue-tubes.netlify.app) | Installable colour-sort puzzle that works offline; a built-in solver checks every level before it is shown and powers the hints | JavaScript · Progressive Web App · service worker |
+| [**Hue Tubes**](https://hue-tubes.netlify.app) | Colour-sort puzzle for the web and Android. A solver checks every level, and hints follow one full solution, so pressing Hint always finishes the level. The Android app is Play-ready, with AdMob done the player-friendly way: Google's consent form first, one free hint per level, then an optional video. 330 tests in CI, which also builds the APK; [source](https://github.com/Ashhar-Hussain/hue-tubes) | JavaScript · Capacitor (Android, API 37) · AdMob · Playwright |
 
 ### Papers and manuscripts
 
