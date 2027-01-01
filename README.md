@@ -12,7 +12,7 @@
   <img alt="Open to" src="https://img.shields.io/badge/Open%20to-ML%20%2F%20AI%20roles%20%C2%B7%20funded%20research-C8952E?style=flat-square"/>
 </p>
 
-I build machine-learning models and then try hard to break them. My research is about what happens after the benchmark: models that score 99% and then miss more than a third of real fires under distribution shift, INT8 compression that is lossless in-domain and lossy in the field, and evaluation protocols that can tell the difference. Lately I have been working on generative models: diffusion and flow matching from scratch, LoRA and DreamBooth on Stable Diffusion, and what fast inference really costs. I am also measuring how LLMs handle Urdu: cultural bias, whether they understand what Urdu speakers mean rather than only what they say, and whether a compressed model that looks lossless in English stays lossless in Urdu. And I am testing whether medical reports written from a model's evidence can be checked sentence by sentence.
+I build machine-learning models and then try hard to break them. My research is about what happens after the benchmark: models that score 99% and then miss more than a third of real fires under distribution shift, INT8 compression that is lossless in-domain and lossy in the field, and evaluation protocols that can tell the difference. Lately I have been working on generative models: diffusion and flow matching from scratch, LoRA and DreamBooth on Stable Diffusion, and what fast inference really costs. I am also measuring how LLMs handle Urdu: cultural bias, whether they understand what Urdu speakers mean rather than only what they say, and whether a compressed model that looks lossless in English stays lossless in Urdu. I am testing whether medical reports written from a model's evidence can be checked sentence by sentence. My newest paper asks when the ranking of two AI agents depends on how success is counted.
 
 Researcher at the Department of Computer Science & IT, University of Kotli (AJ&K). The portfolio projects below ship as executed notebooks you can rerun on a free Colab runtime, the paper repositories hold the code behind J1 and J2, and the live demos open in any browser.
 
@@ -67,9 +67,10 @@ Built for fictional businesses to show what a client gets. Each one opens in any
 
 ### Papers and manuscripts
 
+- **[J3]** A. Hussain\*. *One Model, Many Metrics: A Measurement Model for AI-Agent Reliability.* Journal of Machine Learning Research, submitted January 2027.
 - **[J1]** A. Hussain\*, A. Kabir, N. Ali, M. Y. Shabir, M. Rashid, Z. Mehmood. *Benchmark Accuracy Overstates the Performance of Explainable Wildfire Detection Models Under Distribution Shift.* Discover Artificial Intelligence (Springer Nature), revised submission in review. [code](https://github.com/Ashhar-Hussain/Evaluation-Code)
 - **[J2]** A. Hussain\*. *Lossless In-Domain, Lossy under Shift: Post-Training Quantization Can Make Tiny Machine Learning Wildfire Detectors Miss Fires.* Neurocomputing (Elsevier), submitted December 2026. [code](https://github.com/Ashhar-Hussain/TinyMWAMNet) · [supplementary](https://github.com/Ashhar-Hussain/supplementary)
-- **[M1]** A. Hussain et al. *MTL-LDL-SG: a lightweight multi-task network for tomato leaf disease classification, lesion segmentation and severity estimation.* Ready for submission (Elsevier).
+- **[M1]** A. Iqbal, A. Hussain\*, A. Kabir. *MTL-LDL-SG: a lightweight multi-task network with Sandglass blocks and label-distribution learning for tomato leaf disease classification, lesion segmentation and severity estimation.* Ready for submission (Elsevier).
 
 ### Research pilots
 
